@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated:** December 11, 2026
+**Last updated:** December 12, 2026
 
 Phone Eats First ("we", "our", or "the app") is built and operated by Wyatt Flewelling. This policy explains what information the app collects, how it is used, and the choices you have. It covers the iPhone app and the Android app.
 
@@ -11,10 +11,10 @@ If anything here is unclear, email **wyattflew@yahoo.com**.
 ## 1. What we collect
 
 ### When you sign in
-You must sign in before you can post: with **Sign in with Apple** on iPhone, or with your **Google account** on Android. The sign-in is handled by Firebase Authentication (Google). From it we receive:
+You must sign in before you can post: with **Sign in with Apple** or your **Google account** on iPhone, or with your **Google account** on Android. On iPhone you can connect both to the same account in Settings. The sign-in is handled by Firebase Authentication (Google). From it we receive:
 - an account ID,
 - the email address the provider shares (with Apple you can choose "Hide My Email", which gives us a relay address instead of your real one),
-- on iPhone, the name you allow Apple to share; on Android, your Google account name and profile picture, as Google provides them.
+- with Apple, the name you allow Apple to share; with Google, your Google account name and profile picture, as Google provides them.
 
 Your email and name are used only to run and secure your account. They are never shown to other users.
 
@@ -58,7 +58,7 @@ On **Google Firebase** (Firestore, Firebase Storage, Firebase Authentication), o
 
 - **Firebase (Google):** hosts your account, posts, friends and photos.
 - **Apple** (iPhone): Sign in with Apple, and App Store purchases of Phone Eats First Pro. https://www.apple.com/legal/privacy/
-- **Google** (Android): Google sign-in, Google Play purchases of Pro, and Google Play's in-app review prompt. https://policies.google.com/privacy
+- **Google:** Google sign-in (iPhone and Android), and on Android, Google Play purchases of Pro and Google Play's in-app review prompt. https://policies.google.com/privacy
 
 ---
 
